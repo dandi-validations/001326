@@ -1,0 +1,52 @@
+=== dandi-validation image ===
+{
+  "validator_versions": {
+    "dandi": "0.82.0+28.gbec91fa4",
+    "dandischema": "0.14.0",
+    "nwbinspector": "0.7.2",
+    "pynwb": "4.2.0",
+    "hdmf": "6.2.0",
+    "bids-validator-deno": "3.1.1"
+  },
+  "tool_versions": {
+    "datalad": "1.8.0",
+    "datalad-container": "1.2.6",
+    "datalad-fuse": "0.7.0+14.ge480cd8",
+    "remfile": "0.1.15",
+    "con-duct": "0.23.0",
+    "bidsschematools": "1.2.7"
+  },
+  "git": "git version 2.56.0",
+  "git_annex": "10.20260717-g0c917920c80ab1e8cc3d8f5886537708949e1659"
+}
+=== Minting the DataLad dataset of Dandiset 001326 from its S3 manifest ===
+fromkey(ok): /home/runner/work/001326/001326/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001326/sub-1/sub-1_ses-20230218_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001326/001326/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001326/sub-1/sub-1_ses-20230226_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001326/001326/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001326/sub-2/sub-2_ses-20230902_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001326/001326/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001326/sub-3/sub-3_ses-20230218_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001326/001326/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001326/sub-3/sub-3_ses-20230225_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001326/001326/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001326/sub-5/sub-5_ses-20230706_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001326/001326/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001326/sub-5/sub-5_ses-20230822_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001326/001326/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001326/sub-6/sub-6_ses-20230823_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001326/001326/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001326/sub-0/sub-0_ses-20230901_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001326/001326/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001326/sub-9/sub-9_ses-20230908_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001326/001326/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001326/sub-8/sub-8_ses-20220228_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001326/001326/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001326/sub-4/sub-4_ses-20230907_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001326/001326/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001326/sub-7/sub-7_ses-20220831_ecephys.nwb (file) [registered URL]
+action summary:
+  fromkey (ok: 13)
+Registered 13 of 13 files with their S3 URLs (none downloaded).
+=== Validating Dandiset 001326 (--missing-file-content=stream, -J 8) ===
+dandi validate exited with 1
+=== Summarizing results ===
+=== Writing results ===
+run(ok): /home/runner/work/001326/001326/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0 (dataset) [apptainer exec --cleanenv code/envs/dand...]
+add(ok): derivatives/validation.jsonl (file)
+add(ok): derivatives/validation_summary.txt (file)
+add(ok): sourcedata/001326/dandiset.yaml (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 3)
+  get (notneeded: 5)
+  run (ok: 1)
+  save (ok: 1)
